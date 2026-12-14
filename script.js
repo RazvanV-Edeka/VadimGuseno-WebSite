@@ -237,7 +237,7 @@ function updateWhatsappLink() {
   whatsappLinks.forEach((link) => {
     const messageKey = link.dataset.whatsappKey || "wa.default";
     const message = t(messageKey) || t("wa.default");
-    const phoneNumber = link.dataset.whatsappNumber || "436601017777";
+    const phoneNumber = link.dataset.whatsappNumber || "436704093793";
     link.href = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
   });
 }
